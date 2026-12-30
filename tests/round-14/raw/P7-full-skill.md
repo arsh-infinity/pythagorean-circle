@@ -1,0 +1,79 @@
+I understood: this is Micron, a systems programming language combining Oberon's simplicity with C's low-level power, and you want a critical, honest review of what is wrong, missing or unclear, plus the questions and criticism to expect, before sharing it publicly.
+
+- Why use this instead of Zig, Rust or Odin? The post never compares.
+- How does it compare with Ada, Modula-2, C3 or Free Pascal?
+- What about memory safety? Raw pointers and pointer arithmetic look as unsafe as C.
+- What do I gain over C there?
+- Which checks exist for bounds, nil and use-after-free, and at which level?
+- The name is taken: Micron is the big memory-chip company.
+- It will be impossible to search for, and maybe a trademark problem.
+- "MicroOberon" would be clearer and easier to find.
+- The post has no code sample; show ten lines beside the same thing in C.
+- Name one thing it can do that C can't.
+- The post is a dense wall of text and history; shorten it.
+- How fast is it against C with gcc -O2? No numbers are given.
+- How much slower is native code than your own C99 output?
+- A benchmark suite port exists, so publish the results.
+- "Power of C" oversells native backends that are mostly stack-based and unoptimised.
+- The README itself says "expect that there are still bugs"; what is safe today?
+- The post calls native backends unfinished, while the README ticks them as done.
+- Only Linux x86_64 has a ready binary; where are Windows and macOS?
+- ARM users have no download either.
+- Building means downloading three zips, renaming folders and compiling Lua by hand.
+- Why a custom build system (BUSY) and your own Qt fork (LeanQt)?
+- Why not one git clone and make, a package or a Docker image?
+- An open issue reports that this build fails.
+- Is anyone besides you using it?
+- Are there outside contributors or real projects?
+- After Oberon+ and Luon, which language will still be maintained?
+- Who takes over if you stop? One-person languages are risky for real work.
+- Without users, libraries and tools, a kernel or driver project is a big risk.
+- `begin/end`, `:=` and `#` for "not equal" will put off C programmers.
+- Every keyword exists in upper and lower case; why allow two styles?
+- Optional semicolons and Pascal operators add still more ways to write everything.
+- Mixed styles in one codebase will hurt readability.
+- There's no VS Code extension, LSP server or syntax highlighting mentioned.
+- Nobody wants to switch to your own Qt IDE just to try it.
+- Is there a package manager, formatter or debugger outside that IDE?
+- What does the standard library have: strings, files, networking, containers?
+- Libraries matter more to me than ports of old systems.
+- Levels 0 to 5 are opaque numbers; use names like no-heap or no-gc.
+- The README's level list also skips level 2, though an example uses it.
+- Show a wrong import being refused, with its real error message.
+- Show a real bug that levels prevent.
+- Levels are your one new idea, but they are buried; lead with them.
+- Does one heap-using helper force my whole module up a level?
+- What do I do at level 1 if I need a level 3 library?
+- Will big projects just drift to the highest level?
+- Do levels split libraries into groups that can't use each other?
+- What if I want objects without exceptions? A strict ladder can't say that.
+- Why is garbage collection in a systems language at all?
+- How do garbage-collected and manually managed pointers mix?
+- Six levels, generics, interfaces and garbage collection: is this still Oberon's simplicity?
+- It can look like several languages glued together under one name.
+- The compiler is GPL; does that affect my own program?
+- State it plainly, with a linking exception if needed.
+- Can I ship closed firmware statically linked with the MPL/LGPL runtime?
+- Can it read C headers, or must I declare every function by hand?
+- "Without wrappers" sounds better than writing every extern declaration.
+- How are C structs, varargs and macros handled?
+- How does it handle threads, atomics, volatile and interrupts? Kernels need them.
+- Is there inline assembly?
+- The proof is ports of old systems: Project Oberon, P4 Pascal and Smalltalk-80.
+- Show one modern program or a driver on real hardware, not an emulator.
+- The Raspberry Pi port seems unfinished.
+- A Raspberry Pi Pico, STM32 or ESP32 example would convince me more.
+- What is Oberon, and why should I care in 2026? One sentence, please.
+- Oberon never caught on; why would this version?
+- Is there a browser playground, so I can try it in a minute?
+- Is the language stable and versioned, or will my code break next year?
+- Is there a frozen 1.0 specification?
+- Why no LLVM, QBE or GCC backend for optimisation?
+- Downloads and the textbook use plain http, without checksums or signatures.
+- The post's Readme link is cut off ("Readme.m....").
+- The README lacks a plain hello world and a two-line "why".
+- An `extern C` call at level 1 could still allocate heap memory.
+- Could a callback from level 1 into higher-level code get round the guarantee?
+- AI tools know Zig and Rust better; who will write Micron code?
+
+An AI made this list, so show your work to a real person too. For the check sheet, ask for **full**.

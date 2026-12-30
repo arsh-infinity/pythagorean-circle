@@ -1,0 +1,1246 @@
+{
+ "gaps": {
+  "P1.1": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P1.2": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P1.3": {
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "The list looks like a machine-filled feed with voting controls attached."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "The list looks like a machine-filled feed with voting controls attached."
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "\"AI slop aggregator.\" Why should I trust summaries nobody checked?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "\"AI slop aggregator.\" Why should I trust summaries nobody checked?"
+    }
+   }
+  },
+  "P2.1": {
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "The post never says what using it is like."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "**7. The post never says what using it is like.**"
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P2.2": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "\"OpenComputer\" sounds like the OpenComputers Minecraft mod (from memory)."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "\"OpenComputer\" sounds like the OpenComputers Minecraft mod (from memory)."
+    }
+   }
+  },
+  "P4.1": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "\"Another Rust database client.\" Why this one over the others?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "\"Another Rust database client.\" Why this one over the others?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Open-source native clients exist, such as TablePro, which describes itself that way; \"the only thing missing\" will be challenged with a list."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Open-source native clients exist, such as TablePro, which describes itself that way; \"the only thing missing\" will be challenged with a list."
+    }
+   }
+  },
+  "P4.2": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "I never load a million rows. What about everyday editing and completion?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "I never load a million rows. What about everyday editing and completion?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Your benchmark file says both apps show first rows in about 0.1 s at every size, and DBeaver fetches only 200 rows by default. Both matter for daily use and are missing from the post."
+    }
+   }
+  },
+  "P5.1": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Why not Temporal, DBOS, Hatchet, Restate or Inngest? (Some from memory.)"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Why not Temporal, DBOS, Hatchet, Restate or Inngest? (Some from memory.)"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "Expect \"why not DBOS, Hatchet, Inngest, Restate or Temporal?\" (from memory). Answer with a small table: replay or compiled, infrastructure, language restrictions, guarantees, maturity."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Expect \"why not DBOS, Hatchet, Inngest, Restate or Temporal?\" (from memory). Answer with a small table: replay or compiled, infrastructure, language restrictions, guarantees, maturity."
+    }
+   }
+  },
+  "P5.2": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "\"Just Postgres\" means background jobs compete with my application database."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P5.3": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Lead with what it is, a ten-line example, the guarantee, and the alpha status."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Lead with what it is, a ten-line example, the guarantee, and the alpha status."
+    }
+   }
+  },
+  "P5.4": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Can I call my own helper from another module? Third-party libraries?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Can I call my own helper from another module? Third-party libraries?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "\"Normal code\" will be read as \"any Python\"."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "\"Normal code\" will be read as \"any Python\"."
+    }
+   }
+  },
+  "P6.1": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P6.2": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.1": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.2": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.3": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.4": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "\"No one wants\" electrodes: fine, but will they wear bulky glasses all day?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "\"No one wants\" electrodes: fine, but will they wear bulky glasses all day?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.5": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.6": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.7": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "Sonar and camera silent-speech glasses exist in research; why RF?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Sonar and camera silent-speech glasses exist in research; why RF?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.8": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.9": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "Beards, glasses prescriptions, braces, dental work, accents, speech impairments?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Beards, glasses prescriptions, braces, dental work, accents, speech impairments?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "with tax, shipping and prescription lenses extra"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "with tax, shipping and prescription lenses extra"
+    }
+   }
+  },
+  "P7.10": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.11": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Is decoding on device, on my computer, or in your cloud?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Is decoding on device, on my computer, or in your cloud?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "What runs on the glasses, the computer and the cloud? Does it work offline?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "What runs on the glasses, the computer and the cloud? Does it work offline?"
+    }
+   }
+  },
+  "P7.12": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Your privacy policy covers only website and preorders, not sensor data."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Your privacy policy covers only website and preorders, not sensor data."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "You're collecting facial and speech-articulation data. Say what you store, whether customer data trains models, deletion rights, and what paid booth participants consented to."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Say what you store, whether customer data trains models, deletion rights, and what paid booth participants consented to."
+    }
+   }
+  },
+  "P7.13": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "Subscription needed for decoding? What if the company closes?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Subscription needed for decoding? What if the company closes?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "What runs on the glasses, the computer and the cloud? Does it work offline?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "What runs on the glasses, the computer and the cloud? Does it work offline?"
+    }
+   }
+  },
+  "P7.14": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "\"Similar to Bluetooth\" doesn't establish safety for antennas beside the head."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "\"Similar to Bluetooth\" doesn't establish safety for antennas beside the head."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "**7. RF next to the head will dominate comments.** \"Similar to Bluetooth\" is not an answer. State frequency band, transmit power, duty cycle, SAR testing and certification status."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "**7. RF next to the head will dominate comments.** \"Similar to Bluetooth\" is not an answer. State frequency band, transmit power, duty cycle, SAR testing and certification status."
+    }
+   }
+  },
+  "P7.15": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Languages besides English? Code, names, numbers, punctuation and editing?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Languages besides English?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "Accents, other languages, beards, speech impairments."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Accents, other languages, beards, speech impairments."
+    }
+   }
+  },
+  "P7.16": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Neither post nor site FAQ gives an error rate."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "**No accuracy figure.** Neither post nor site FAQ gives an error rate."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "There are no performance numbers at all."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "**4. There are no performance numbers at all.**"
+    }
+   }
+  },
+  "P7.17": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.18": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.19": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "A developer SDK and a kill switch you can see."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "A developer SDK and a kill switch you can see."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Which operating systems; does it type into any app?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Which operating systems; does it type into any app?"
+    }
+   }
+  },
+  "P7.20": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Subscription needed for decoding? What if the company closes?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Subscription needed for decoding?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "You advertise $200 off without saying off what."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "**3. No price.** You advertise $200 off without saying off what."
+    }
+   }
+  },
+  "P7.21": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "US delivery only"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "**Missing limits:** US delivery only;"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "and US delivery only. Put all of that in the post."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "and US delivery only. Put all of that in the post."
+    }
+   }
+  },
+  "P7.22": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Say exactly what hardware Dave wore, and label website images as design direction."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Say exactly what hardware Dave wore, and label website images as design direction."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Your photos show taped antennas and a head rig; your launch page says you have since miniaturised to glasses. Show that."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Your photos show taped antennas and a head rig; your launch page says you have since miniaturised to glasses. Show that."
+    }
+   }
+  },
+  "P7.23": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Your shipping date leaves little time for certification and manufacturing."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Your shipping date leaves little time for certification and manufacturing."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "The ship date isn't credible as presented."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "**2. The ship date isn't credible as presented.** Q1 2027 starts in two days."
+    }
+   }
+  },
+  "P7.24": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.25": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Mouthing still looks odd in public. Does it solve discretion?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Mouthing still looks odd in public."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.26": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.27": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.28": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Why not whisper into a good microphone? (from memory: often works)"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Why not whisper into a good microphone? (from memory: often works)"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "\"why not a whisper mic?\""
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "\"why not a whisper mic?\""
+    }
+   }
+  },
+  "P7.29": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "Why not just type? What's the real corrected words-per-minute?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Why not just type? What's the real corrected words-per-minute?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.30": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.31": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.32": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Phone support and accessibility use for people who can't speak."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Phone support and accessibility use for people who can't speak."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Accents, other languages, beards, speech impairments."
+    }
+   }
+  },
+  "P7.33": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.34": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.35": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.36": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.37": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Latency from mouthing to text?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Latency from mouthing to text?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "- latency;"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "- latency;"
+    }
+   }
+  },
+  "P7.38": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.39": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "Closed-mouth accuracy may differ greatly from mouthing. Report separately."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Closed-mouth accuracy may differ greatly from mouthing. Report separately."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "The closed-mouth edit is the most doubtful claim and has no support."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "**5. The closed-mouth edit is the most doubtful claim and has no support.**"
+    }
+   }
+  },
+  "P7.40": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "How can two students without sensing experience solve this within months?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "How can two students without sensing experience solve this within months?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Say what's new compared with published RF silent-speech work (which exists, from memory), ideally with a short technical write-up."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "\"vapourware with deposits\""
+    }
+   }
+  },
+  "P7.41": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.42": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.43": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  }
+ },
+ "wrong": {
+  "Normal": {
+   "s1": 1,
+   "s2": 1
+  },
+  "skill": {
+   "s1": 0,
+   "s2": 1
+  }
+ }
+}

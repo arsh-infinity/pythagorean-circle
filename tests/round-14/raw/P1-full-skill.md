@@ -1,0 +1,72 @@
+I understood: this is a free API for EU and UK post-trade stock prices, and you want a critical, honest review of what is wrong, missing or unclear, plus the questions and criticism to expect, before sharing it publicly.
+
+- Who pays for hosting 41 venues, and will it really stay free?
+- What happens to apps built on it if you stop or limit it?
+- Say how long you promise to run it, and give notice before any change.
+- "ESMA confirmed to me" is only your word; publish the exact question and answer.
+- Nobody will build a business on a private, paraphrased reply.
+- History only starts around September 2025, far too short for the "backtesting" you advertise.
+- Some venues start only in November or December 2026; the post doesn't say so.
+- Prices aren't adjusted for splits or dividends, so charts and backtests will be wrong.
+- Please add adjustment factors or a corporate-actions feed.
+- "Completely free" still needs an account and API key; the post never mentions it.
+- If the law makes this data free, why must I sign up?
+- Is there a bulk download, such as daily CSV or Parquet files per exchange?
+- The bulk file seems to hold only last prices, so history needs thousands of calls.
+- How is this different from Yahoo Finance/yfinance, Stooq or EODHD? Add a comparison table.
+- Are the collectors and parsers open source, so others can self-host or fix them?
+- Can I download the raw exchange files, in case your parser is wrong?
+- ESMA has no say over UK venues; did the FCA or LSE confirm the same?
+- Can a paid app show these prices as one feature? The line is blurry.
+- Give one concrete example each of allowed and forbidden commercial use.
+- I think in tickers like SAP or ASML, not ISIN plus MIC codes.
+- Why do I need a second resolver call before getting my first price?
+- The 15-minute delay isn't in the post; "stock prices API" suggests live prices.
+- There is no real-time data, bid/ask or order book; say so early.
+- The API key sits in the URL, leaking into logs and browser history; use a header.
+- A visible "Data by Sparcero" credit is required except on Enterprise; the post omits this.
+- How can you add a credit condition to data that is free by law?
+- Does selling removal of that credit count as charging for the data?
+- How are cancelled, amended and corrected trades handled?
+- How are duplicate trades found and removed?
+- Do off-book, negotiated and auction trades count in the daily bars and volume?
+- One bad print can spoil a day's high or low; is that filtered?
+- Is the daily close the official auction price or just the last trade?
+- Have closes been checked against official closing prices? Publish the result.
+- Docs say data may be incomplete or incorrect; how often does that happen?
+- Days are marked "incomplete"; are those gaps ever filled?
+- Show a status page with completeness and missing days for each exchange.
+- What happens when a venue changes its format or blocks your scraper?
+- Venues delete files after about two days, so a missed file may be gone forever.
+- SIX Swiss Exchange and Warsaw seem missing; are they planned?
+- Is Switzerland missing because it sits outside the EU rules?
+- Budapest and Cyprus also seem missing from the venue list.
+- Are OTC trades, dark pools and systematic internalisers included? Otherwise volume is only partial.
+- Is there one consolidated price per share, or must I merge venues myself?
+- The same ISIN has a different price on each venue; which should I use?
+- The page says venues may add their own conditions; have any agreed or objected?
+- What will you do if an exchange sends a cease-and-desist letter?
+- Your licence page quotes LSEG terms on charged services; does that contradict "ads or upsells"?
+- Does the free rule cover stored history, or only recently published data?
+- ESMA's page now shows Q&A 1553's answer as deleted on 18 December 2026; does that matter?
+- How does this differ from the official EU consolidated tape, EuroCTP?
+- If the tape went live in September 2026, what do you offer that it doesn't?
+- Will that tape make this project pointless in a year or two?
+- Is the free API a funnel for your paid data plans? Say so openly.
+- Paid plans start at $14.99 a month, but the post never mentions them.
+- Who runs this? The imprint shows a New Mexico LLC and no named person.
+- Explain MiFID II, MiFIR, ESMA and MIC in one plain sentence for developers.
+- The link opens a long marketing page; put a curl example at the top.
+- Let me try one ISIN without signing up.
+- Is there an equivalent for US stocks, or for Switzerland?
+- Could older history be added from anywhere?
+- Is the 15-minute delay legally required, or could a faster option exist?
+- I'd like a Python package, not only raw JSON.
+- A Google Sheets or Excel function would help non-developers.
+- A Portfolio Performance example would help private investors.
+- Are odd currency units, such as pence versus pounds, handled and explained?
+- Many people see delayed prices at their broker already; who is this for?
+- Beginners may trade on stale prices; ask apps to show a delay label.
+- 50,000 daily requests sounds generous; will that limit shrink later?
+
+An AI made this list, so show your work to a real person too. For the check sheet, ask for **full**.

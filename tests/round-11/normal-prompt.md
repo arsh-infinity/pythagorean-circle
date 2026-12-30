@@ -1,0 +1,1 @@
+I'm about to share these projects publicly. Review each one critically and honestly. Tell me what's wrong or weak, what's missing or unclear, and what questions or criticism I should expect from readers. Be specific, skip the praise, and put the most important things first. At most 1,000 words for each.

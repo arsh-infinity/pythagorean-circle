@@ -1,0 +1,78 @@
+I understood: this is DragDropMath, a free website where learners simplify expressions and solve equations by dragging symbols, and you want a critical, honest review of what is wrong, missing or unclear, plus the questions and criticism to expect, before sharing it publicly.
+
+- If only correct moves are allowed, can't I just drag randomly until something works?
+- Students may learn what the interface accepts instead of algebra.
+- Mistakes are how people learn; blocking them hides why they are wrong.
+- Nothing stops a wrong move on paper.
+- When a move is refused, say which rule blocks it, not just snap back.
+- Add a mode that allows a wrong move and shows why it fails.
+- How is this different from DragonBox Algebra?
+- How is it different from Graspable Math, which readers will name first?
+- Algebra Touch and DragginMath will also come up; the post mentions no rival.
+- Say in two lines what is new here.
+- "Move it across and flip the sign" teaches a trick, not the reason.
+- Many teachers actively fight this "change side, change sign" habit.
+- Show the same operation happening on both sides during the drag.
+- Does the skill transfer to pen and paper, or to exams?
+- Has any student or teacher tested it? "Learn math by feel" is a big claim.
+- DragonBox was criticised for weak transfer to paper; is yours any better?
+- Even a small classroom trial with before and after scores would help.
+- Phones and tablets suit dragging best, yet you say mobile is still rough.
+- Will my finger cover small exponents and minus signs?
+- Make touch targets bigger and allow zoom.
+- Could drags get mixed up with scrolling or tapping on a phone?
+- The gestures are hard to guess: tap, drag, quick press and press-and-hold all differ.
+- Highlight what can be dragged, and where it can go, when I pick it up.
+- Without hints, people may get stuck and blame their maths.
+- I wouldn't guess that tapping a number splits it.
+- Can I tell a wrong move from a missed grab?
+- I want to type my own equation and play with it.
+- A sandbox exists, but the post never mentions it and it's easy to miss.
+- It should be the first thing visitors meet.
+- Who is it for: 12-year-olds, struggling students or adults refreshing? State the level.
+- Beginners may find it too abstract, while people who know algebra find it slow.
+- Starting from zero needs more explanation, numbers and pictures first.
+- Is it open source? The footer says MIT, but the post gives no repository link.
+- Teachers want to know the site won't disappear.
+- Can schools host it themselves or translate it?
+- What happens to teachers' links if you lose interest?
+- Can it be used with a keyboard? Dragging alone shuts some students out.
+- Does it work with a screen reader? Schools will ask.
+- Is there another route for people with shaky hands or switch devices?
+- Teachers can share sets but can't see who finished or got stuck.
+- How many tries did each pupil need, and where did they struggle?
+- A simple "finished" code from students would help, without accounts.
+- Progress in the browser is lost on shared school computers or a cleared cache.
+- I also can't continue on another device.
+- Add a way to export and import progress.
+- Show every step written line by line, like work on paper.
+- Undo alone isn't enough; I want to see the whole derivation.
+- Let me export the steps as LaTeX or an image.
+- Dragging, tapping and splitting one by one may get slower than writing.
+- Let me combine small steps I can already do in my head.
+- Do simple arithmetic automatically when I want.
+- Are other valid routes accepted, or only the moves you expected?
+- Is my right answer accepted when written in another form?
+- If a valid move is refused, tell me why.
+- Please add trigonometry, derivatives and integrals next.
+- Complex numbers, vectors and matrices would be good later.
+- Calculus has many valid paths; can dragging stretch that far?
+- "Learn math" is too broad; this is school algebra manipulation only.
+- There are no word problems, graphs or geometry.
+- The hard part is setting up the equation, which this doesn't touch.
+- Computers and AI already simplify expressions; why should students practise this?
+- Your feel comes from 20 years of practice; can beginners really copy it?
+- Is there a real algebra engine underneath, or hand-written rules?
+- How do you prove that no rule is wrong?
+- How does it handle division by zero, √x² = |x| and lost roots?
+- Teacher sets use a text format with `exercises:` and `moves:`; add a visual editor.
+- Most teachers won't write a text format by hand.
+- How long can a link get before chat apps or QR codes break it?
+- Can pupils read the answers from the link?
+- Can it work offline as an installable app for classrooms with poor internet?
+- Does the notation match my school's: ×, ÷ and the decimal comma?
+- The front page has no short video or GIF showing a drag.
+- Show a drag before asking people to try one.
+- Link previews show only one static line, so people may not click.
+
+An AI made this list, so show your work to a real person too. For the check sheet, ask for **full**.

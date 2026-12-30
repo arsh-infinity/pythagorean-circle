@@ -1,0 +1,78 @@
+I understood: this is MeowDisplay, a free open-source app for seeing and controlling a Mac from an iPhone, iPad or Android device, and you want a critical, honest review of what is wrong, missing or unclear, plus the questions and criticism to expect, before sharing it publicly.
+
+- It is a fork of OpenDisplay, credited only in an edit; make that the first line.
+- What exactly is new compared with OpenDisplay?
+- Why fork instead of contributing back, and will fixes flow both ways?
+- The site's front page should credit OpenDisplay too.
+- "iPhone Mirroring in reverse" is confusing; say "control your Mac from your phone".
+- Isn't this just remote desktop or VNC?
+- Is it a second screen, a remote desktop or a window manager?
+- How is it different from Jump Desktop and Screens?
+- How is it different from Sidecar, Duet and Luna Display?
+- How does it compare with RustDesk, Chrome Remote Desktop or Moonlight/Sunshine?
+- Why choose it over Sill, which is reportedly free and open source too?
+- Mirage, Astropad Workbench and TouchNow will be named as well.
+- What latency do you get over USB, Wi-Fi and 5G?
+- Give frame rate, resolution and bitrate too; there are no numbers.
+- Compare those numbers with Jump Desktop or Moonlight.
+- "Pretty reliable on a moving bus" is one anecdote, not a measurement.
+- It needs Screen Recording and Accessibility, which means full control of my Mac.
+- That is a lot of trust for a small unknown developer.
+- Has anyone outside the project audited the pairing and encryption?
+- Mac only as the host; will Windows or Linux be supported?
+- Mac text and buttons are tiny on a phone; is it really usable?
+- Are windows resized to fit the phone, or only scaled down?
+- Automatic phone-width windows with bigger text would help a lot.
+- What is it actually good for day to day?
+- Who would work this way for more than a minute?
+- macOS is built for a pointer and a large display.
+- Remote use needs your own Tailscale or VPN; the bus story hides that.
+- Can beginners get simple remote access built in?
+- Chrome Remote Desktop is the obvious comparison for easy setup.
+- The site shows animated demos; show a real recording of a phone and Mac.
+- Put one 30-second unedited video at the top.
+- Show a finger on the screen, so the touch modes make sense.
+- Too many modes: Mirror, Extend, Window view, Direct, Natural, Smart Touch, Trackpad.
+- Pick one good default and hide the rest.
+- Which mode should a new user start with?
+- Invented names like Stage Peek and Smart Touch don't tell me what matters.
+- The website is overloaded; I can't tell in ten seconds what it is.
+- Endless sections and moving demos hide the main point.
+- The cat name and "Meow" make it hard to recommend at work.
+- The name also doesn't say what the app does.
+- How much battery does an hour of streaming use, and does the phone heat up?
+- Does the Mac itself heat up while encoding?
+- How much mobile data does it use?
+- Free with what catch? Will features become paid later?
+- With no income, will it be abandoned?
+- Who maintains the Mac, iOS and Android apps in a year?
+- What happens if Apple adds this itself, or brings Sidecar to iPhone?
+- If my phone is stolen, can the thief control my Mac?
+- Is there a Face ID check before connecting?
+- The "Always Allow" setting makes a lost, unlocked phone risky.
+- Could someone pair a phone secretly and spy on a partner or colleague?
+- Does the Mac always show a clear sign that someone is connected?
+- Extend seems to rely on Apple's private display interface; will macOS updates break it?
+- Android lags behind; when will it catch up?
+- Floating windows and lock-screen control seem to be iPhone/iPad only.
+- The post says Android is in closed testing, but Google Play appears elsewhere; which?
+- Mac version numbers differ too: 2.1 in one place, 2.2 in another.
+- What happens when the Mac sleeps, locks or restarts while I'm away?
+- Will it wake reliably while I'm in another city?
+- Does it work with the lid closed and no external display?
+- Can I get past FileVault or the login screen after a reboot?
+- Is leaving a closed MacBook powered on at home safe for heat and battery?
+- Does DRM video such as Netflix show, or just a black screen?
+- Can an old iPad be a second monitor, and which iOS version is needed?
+- How well does typing work, with external keyboards, shortcuts and dictation?
+- It could suit watching coding agents or a terminal from the sofa; show that.
+- If AI agents do small Mac tasks from chat, do I need this?
+- Work Macs often forbid these permissions, so employers may not allow it.
+- How much of the code is AI-generated? It grew very fast.
+- Can one person maintain that much?
+- Open issues report clipboard sync as broken; is that fixed?
+- The docs admit some features aren't fully checked on real devices.
+- Does "Privacy Shield" make people nearby think the Mac is locked?
+- Is GPLv3 compatible with the App Store, given other contributors' code?
+
+An AI made this list, so show your work to a real person too. For the check sheet, ask for **full**.

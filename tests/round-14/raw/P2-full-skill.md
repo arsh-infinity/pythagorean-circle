@@ -1,0 +1,78 @@
+I understood: this is Pryzmera, a Windows PDF viewer that renders heavy CAD files on the GPU, and you want a critical, honest review of what is wrong, missing or unclear, plus the questions and criticism to expect, before sharing it publicly.
+
+- Windows only? Where are the Linux and macOS builds, and are they planned?
+- The post never mentions the Windows 10+, x86_64 requirement.
+- A web version or ARM build would help people who can't install it.
+- The post never says it is paid, with a 30-day trial; say so up front.
+- The site asks $60 individual or $120 per team seat; put that in the post.
+- The price shows as "-----" on the licences page until its script loads.
+- Is it open source? The post should say plainly that it is closed.
+- Why pay, when SumatraPDF, browsers and Acrobat Reader are free?
+- Could there be a free version for home users?
+- You compare only with Adobe Acrobat, the easiest target.
+- How does it do against SumatraPDF, MuPDF and Chrome/PDFium on the same file?
+- And against Bluebeam, Foxit, PDF-XChange and Okular?
+- Thousands of FPS means nothing on a 60-144 Hz screen.
+- Show time to first page, load time and zoom delay instead.
+- "1200-5700x faster" has no method: which file, Acrobat version and settings?
+- How did you measure Acrobat's FPS at all?
+- Loading is "only" 2-10x faster, yet that is what people actually feel.
+- Is it fair to compare cached GPU redraws with Acrobat's full redraw?
+- Show a side-by-side video of the stress-test file in both viewers.
+- I won't install an unknown program just to see whether the claim is true.
+- Can it measure distance, area and scale? CAD users need that.
+- Can I annotate, highlight, comment or mark up drawings?
+- Can it print, fill forms or sign? The site lists none of these.
+- Can I switch layers on and off, such as electrical or plumbing?
+- Viewing is only half the job; I'd still need Acrobat or Bluebeam beside it.
+- How correct is the rendering? A fast but wrong drawing is dangerous.
+- Does it handle transparency, blend modes, soft masks and overprint?
+- What about ICC colours, odd fonts and broken PDFs?
+- Publish results from a PDF conformance test set.
+- Put screenshots beside Acrobat's output, so people can compare quality.
+- PDFs are a classic malware route; is your hand-written parser sandboxed or fuzzed?
+- Why should I trust a closed .exe from an unknown maker?
+- Who fixes security bugs, and how fast?
+- Is the installer code-signed, or will Windows SmartScreen warn people?
+- How does it run on an office laptop with integrated graphics?
+- How much VRAM and RAM does a huge file need?
+- What happens with thousands of pages in one file?
+- What happens when a document doesn't fit in VRAM?
+- The only machine quoted has a GTX 1080; state minimum requirements.
+- The documentation page says only "Coming Soon" while licences are on sale.
+- So I can't check shortcuts, settings or supported PDF features before buying.
+- How is anti-aliasing done with triangles?
+- Is small text as sharp as in Acrobat, without hinting or subpixel rendering?
+- Do thin CAD lines and hairlines stay visible?
+- Do curves show facets when I zoom in very far?
+- What is the maximum zoom, and does geometry get rebuilt there?
+- Which language is it written in now?
+- Which graphics API does it use: Vulkan, Direct3D or OpenGL?
+- What were the first two versions, and why were they dropped?
+- That story is the interesting part for developers; tell it.
+- Will you license the renderer as a library or SDK? That may be worth more.
+- Could it run in the browser through WebGPU/WASM?
+- The trial sends your server a hash identifying the computer; disclose that first.
+- Does the trial work offline? Offices with confidential drawings will ask.
+- Activations are permanent and can't be transferred; reinstalling Windows may use another one.
+- There is a limit of five activations, so long-term users may run out.
+- What happens to my licence if the company or activation server disappears?
+- A solo developer may stop or sell; will the engine then be opened?
+- Is it a one-time purchase, and what happens after one year of updates?
+- The terms mention Artifex technology, MuPDF's company; which part is that?
+- That needs explaining beside "I wrote it by hand".
+- Who is behind it? The site names only "ABYSSFOUNDRIES", with no about page.
+- Your father's story is the best hook, but the site leaves it out.
+- The stress test is your own file; test public real-world CAD PDFs too.
+- Does it have tabs, bookmarks and side-by-side pages?
+- Is there an outline panel for long documents?
+- Does it reopen a file at the last page?
+- Do links, copying text and password-protected files work?
+- Isn't the real fix cleaner CAD exports, or sharing DWG/DXF files?
+- Most PDFs already open fine in a browser; is the market big enough?
+- Does it work with touch, a pen or a screen reader?
+- How much battery does it use on a laptop?
+- Why not use Vello, Pathfinder or Skia instead of your own tessellator?
+- Why tessellate on the CPU instead of using compute shaders?
+
+An AI made this list, so show your work to a real person too. For the check sheet, ask for **full**.

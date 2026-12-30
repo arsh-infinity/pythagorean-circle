@@ -1,0 +1,12 @@
+{
+  "name": "pythagorean-circle",
+  "owner": { "name": "The Pythagorean Circle" },
+  "description": "Check sheet and Claude skill for work made with AI help.",
+  "plugins": [
+    {
+      "name": "pythagorean-circle",
+      "source": "./",
+      "description": "Checks work made with AI help: what is proved, who did what, and what nobody has checked yet."
+    }
+  ]
+}

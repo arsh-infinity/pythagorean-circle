@@ -1,0 +1,663 @@
+[
+ {
+  "id": "P1.1",
+  "gap": "The site surrounds the post list with extra interface (such as a second column), so very few posts are visible at once.",
+  "people": 2,
+  "comments": [
+   50963710,
+   50964175
+  ]
+ },
+ {
+  "id": "P1.2",
+  "gap": "The interface is visually too busy and cluttered and lacks a clear visual hierarchy.",
+  "people": 3,
+  "comments": [
+   50963725,
+   50964349,
+   50965112
+  ]
+ },
+ {
+  "id": "P1.3",
+  "gap": "The site looks like low-effort AI-generated 'slop'.",
+  "people": 2,
+  "comments": [
+   50963725,
+   50964203
+  ]
+ },
+ {
+  "id": "P2.1",
+  "gap": "The post describes the product as an alternative to Devin without explaining what Devin is or directly what this product does.",
+  "people": 3,
+  "comments": [
+   50583595,
+   50586844,
+   50586865,
+   50587339
+  ]
+ },
+ {
+  "id": "P2.2",
+  "gap": "The name OpenComputer is already used by, or easily confused with, another project.",
+  "people": 2,
+  "comments": [
+   50581844,
+   50583708
+  ]
+ },
+ {
+  "id": "P4.1",
+  "gap": "The post does not say what advantage it has over other modern or free database clients that already exist (e.g. dbx, DB Pro, dbflux).",
+  "people": 3,
+  "comments": [
+   50429547,
+   50432893,
+   50434278
+  ]
+ },
+ {
+  "id": "P4.2",
+  "gap": "Client speed is a weak selling point, because query time on the database or features and safety matter more to users than fast row rendering.",
+  "people": 2,
+  "comments": [
+   50429820,
+   50440837
+  ]
+ },
+ {
+  "id": "P5.1",
+  "gap": "It is not clear how it differs from Temporal, which it closely resembles.",
+  "people": 2,
+  "comments": [
+   50404535,
+   50404983,
+   50406179
+  ]
+ },
+ {
+  "id": "P5.2",
+  "gap": "Postgres is the only supported database; SQLite should be an option.",
+  "people": 2,
+  "comments": [
+   50400505,
+   50400572
+  ]
+ },
+ {
+  "id": "P5.3",
+  "gap": "The introduction and docs assume the reader already knows the problem and the domain terms, so a technical non-specialist cannot tell what it does or why it is needed.",
+  "people": 2,
+  "comments": [
+   50403227,
+   50405327
+  ]
+ },
+ {
+  "id": "P5.4",
+  "gap": "It is doubtful how well the approach of compiling user Python code will work with third-party Python packages.",
+  "people": 2,
+  "comments": [
+   50400003,
+   50402148
+  ]
+ },
+ {
+  "id": "P6.1",
+  "gap": "The name Kairos is already used by several other projects and companies, which causes confusion.",
+  "people": 3,
+  "comments": [
+   50358963,
+   50359157,
+   50360410
+  ]
+ },
+ {
+  "id": "P6.2",
+  "gap": "The word 'decisioning' is awkward, unfamiliar jargon.",
+  "people": 4,
+  "comments": [
+   50360390,
+   50361024,
+   50361337,
+   50361531,
+   50361625
+  ]
+ },
+ {
+  "id": "P7.1",
+  "gap": "The product website does not explain how the technology works (for example that it uses radio waves).",
+  "people": 7,
+  "comments": [
+   50340433,
+   50340472,
+   50340809,
+   50340924,
+   50341083,
+   50341248,
+   50341500,
+   50349549
+  ]
+ },
+ {
+  "id": "P7.2",
+  "gap": "The website does not say plainly and early what the product is, including that it is a pair of glasses.",
+  "people": 9,
+  "comments": [
+   50340433,
+   50340459,
+   50340729,
+   50340800,
+   50341500,
+   50342003,
+   50342143,
+   50342177,
+   50343283,
+   50358000
+  ]
+ },
+ {
+  "id": "P7.3",
+  "gap": "The website's scroll-driven animation and altered scrolling are annoying and make it hard to use.",
+  "people": 6,
+  "comments": [
+   50340646,
+   50340729,
+   50340821,
+   50340949,
+   50343283,
+   50346199
+  ]
+ },
+ {
+  "id": "P7.4",
+  "gap": "Why it has to be glasses is unclear, and people would prefer another wearable form such as earbuds, headphones, a necklace or a headband.",
+  "people": 19,
+  "comments": [
+   50340370,
+   50340390,
+   50340401,
+   50340669,
+   50340832,
+   50341111,
+   50341194,
+   50341361,
+   50341965,
+   50342184,
+   50342194,
+   50343860,
+   50346726,
+   50346787,
+   50347786,
+   50352413,
+   50352529,
+   50353069,
+   50353108,
+   50354339
+  ]
+ },
+ {
+  "id": "P7.5",
+  "gap": "Why a throat microphone was not used as the sensor is not addressed.",
+  "people": 2,
+  "comments": [
+   50340370,
+   50340714
+  ]
+ },
+ {
+  "id": "P7.6",
+  "gap": "Why not a sensor placed on the desk or laptop instead of worn on the face.",
+  "people": 2,
+  "comments": [
+   50340489,
+   50341107
+  ]
+ },
+ {
+  "id": "P7.7",
+  "gap": "Why special hardware is needed at all, when software lip reading through an ordinary webcam or phone camera might do the job.",
+  "people": 4,
+  "comments": [
+   50340401,
+   50341661,
+   50346926,
+   50347050,
+   50347735,
+   50349122,
+   50353715
+  ]
+ },
+ {
+  "id": "P7.8",
+  "gap": "It should be an add-on that attaches to a person's existing glasses rather than a complete pair of glasses.",
+  "people": 7,
+  "comments": [
+   50341600,
+   50341888,
+   50342688,
+   50343644,
+   50344534,
+   50346018,
+   50346356
+  ]
+ },
+ {
+  "id": "P7.9",
+  "gap": "The glasses are a problem for people who already wear prescription glasses.",
+  "people": 5,
+  "comments": [
+   50341107,
+   50341387,
+   50341600,
+   50345419,
+   50349122
+  ]
+ },
+ {
+  "id": "P7.10",
+  "gap": "The frames may not fit people with unusual head sizes or noses, and need adjustability or size options.",
+  "people": 6,
+  "comments": [
+   50341512,
+   50341600,
+   50341888,
+   50346787,
+   50348540,
+   50351736
+  ]
+ },
+ {
+  "id": "P7.11",
+  "gap": "Whether decoding can run locally or offline instead of in the cloud, which many see as a requirement.",
+  "people": 17,
+  "comments": [
+   50340999,
+   50343192,
+   50343504,
+   50345178,
+   50345419,
+   50346708,
+   50346964,
+   50347027,
+   50347257,
+   50347823,
+   50349488,
+   50351914,
+   50351929,
+   50351935,
+   50352421,
+   50352529,
+   50356999,
+   50360597,
+   50360644
+  ]
+ },
+ {
+  "id": "P7.12",
+  "gap": "It is not stated where the captured speech data goes, who can see it and how it is used, which raises privacy concerns.",
+  "people": 14,
+  "comments": [
+   50341325,
+   50343192,
+   50343283,
+   50344101,
+   50345178,
+   50346708,
+   50347027,
+   50347257,
+   50347823,
+   50349488,
+   50351935,
+   50354501,
+   50356999,
+   50360597
+  ]
+ },
+ {
+  "id": "P7.13",
+  "gap": "Relying on a cloud service means it may not work when the internet connection or the service is poor or unavailable.",
+  "people": 3,
+  "comments": [
+   50343192,
+   50356999,
+   50360644
+  ]
+ },
+ {
+  "id": "P7.14",
+  "gap": "Whether long-term exposure to a radio transmitter so close to the eyes and brain is safe, and what evidence, testing or approval supports that.",
+  "people": 8,
+  "comments": [
+   50340943,
+   50341959,
+   50344485,
+   50345498,
+   50346157,
+   50346310,
+   50346937,
+   50348970,
+   50352774,
+   50357230
+  ]
+ },
+ {
+  "id": "P7.15",
+  "gap": "Which languages other than English are or will be supported.",
+  "people": 7,
+  "comments": [
+   50341944,
+   50342077,
+   50344279,
+   50345049,
+   50345701,
+   50346277,
+   50350274
+  ]
+ },
+ {
+  "id": "P7.16",
+  "gap": "No accuracy or word error rate figures or benchmarks are given.",
+  "people": 3,
+  "comments": [
+   50342214,
+   50346752,
+   50381234
+  ]
+ },
+ {
+  "id": "P7.17",
+  "gap": "Whether the technology is or can be patented.",
+  "people": 4,
+  "comments": [
+   50341024,
+   50341248,
+   50344540,
+   50349823
+  ]
+ },
+ {
+  "id": "P7.18",
+  "gap": "Large companies such as Meta could copy the idea or bring out their own version.",
+  "people": 2,
+  "comments": [
+   50342258,
+   50349823
+  ]
+ },
+ {
+  "id": "P7.19",
+  "gap": "The glasses should work as a plain input/output device with any agent or software the user chooses, not be tied to the company's own agent.",
+  "people": 5,
+  "comments": [
+   50343537,
+   50347742,
+   50348371,
+   50352008,
+   50354501
+  ]
+ },
+ {
+  "id": "P7.20",
+  "gap": "Whether using the glasses requires a subscription or continuing fee, and how much it costs.",
+  "people": 4,
+  "comments": [
+   50344037,
+   50344101,
+   50351914,
+   50360644
+  ]
+ },
+ {
+  "id": "P7.21",
+  "gap": "Whether it will ship to countries outside the US.",
+  "people": 3,
+  "comments": [
+   50343643,
+   50346025,
+   50350106
+  ]
+ },
+ {
+  "id": "P7.22",
+  "gap": "The product pictures are AI-generated or rendered images of glasses that do not exist yet, which is misleading or hurts trust when taking preorders.",
+  "people": 3,
+  "comments": [
+   50341929,
+   50342045,
+   50342118,
+   50342200,
+   50342240,
+   50343836,
+   50346543
+  ]
+ },
+ {
+  "id": "P7.23",
+  "gap": "The Q1 2027 shipping date is unrealistic.",
+  "people": 5,
+  "comments": [
+   50341852,
+   50341929,
+   50343632,
+   50343836,
+   50344134,
+   50346979
+  ]
+ },
+ {
+  "id": "P7.24",
+  "gap": "The demo or promotional video comes across as satire or a meme rather than a real product.",
+  "people": 2,
+  "comments": [
+   50341031,
+   50343351
+  ]
+ },
+ {
+  "id": "P7.25",
+  "gap": "Silently mouthing words in public would itself look or feel odd and awkward.",
+  "people": 5,
+  "comments": [
+   50340339,
+   50340356,
+   50341252,
+   50342266,
+   50347337
+  ]
+ },
+ {
+  "id": "P7.26",
+  "gap": "Smart glasses carry a social stigma, for example from their association with creepy recording and surveillance.",
+  "people": 3,
+  "comments": [
+   50349464,
+   50350712,
+   50354339
+  ]
+ },
+ {
+  "id": "P7.27",
+  "gap": "Mouthing words without making sound is unnatural and hard to keep up.",
+  "people": 3,
+  "comments": [
+   50341554,
+   50345082,
+   50348585
+  ]
+ },
+ {
+  "id": "P7.28",
+  "gap": "What the advantage is over very quiet speech or whispering, which can be picked up by ordinary microphones or earbuds.",
+  "people": 2,
+  "comments": [
+   50342194,
+   50348585
+  ]
+ },
+ {
+  "id": "P7.29",
+  "gap": "The claim that speaking is faster than typing does not hold for many people, who type as fast as or faster than they talk.",
+  "people": 6,
+  "comments": [
+   50340372,
+   50340741,
+   50340909,
+   50341147,
+   50343978,
+   50361542
+  ]
+ },
+ {
+  "id": "P7.30",
+  "gap": "Dictated speech gives less precise, more rambling text than typing, so it is a poorer way to write prompts or form thoughts.",
+  "people": 9,
+  "comments": [
+   50340952,
+   50341000,
+   50341148,
+   50341201,
+   50341236,
+   50341885,
+   50342239,
+   50342707,
+   50342711,
+   50355312,
+   50407603
+  ]
+ },
+ {
+  "id": "P7.31",
+  "gap": "The technology encourages isolation and replaces real human connection.",
+  "people": 3,
+  "comments": [
+   50340650,
+   50340896,
+   50349270
+  ]
+ },
+ {
+  "id": "P7.32",
+  "gap": "The post overlooks its value for people who cannot speak or have lost their voice through illness or disability.",
+  "people": 8,
+  "comments": [
+   50343020,
+   50344279,
+   50345137,
+   50345446,
+   50349823,
+   50350041,
+   50352346,
+   50353914
+  ]
+ },
+ {
+  "id": "P7.33",
+  "gap": "The post overlooks its value for people who struggle to type because of injury, strain or disability.",
+  "people": 3,
+  "comments": [
+   50340653,
+   50343280,
+   50350106
+  ]
+ },
+ {
+  "id": "P7.34",
+  "gap": "Whether it can be used for dictation or speech in loud environments where microphones fail.",
+  "people": 4,
+  "comments": [
+   50341091,
+   50342704,
+   50345446,
+   50346356
+  ]
+ },
+ {
+  "id": "P7.35",
+  "gap": "The technology could be misused to spy on what people are saying.",
+  "people": 2,
+  "comments": [
+   50340604,
+   50341554
+  ]
+ },
+ {
+  "id": "P7.36",
+  "gap": "Onlookers could lip-read what a user is silently mouthing.",
+  "people": 2,
+  "comments": [
+   50340811,
+   50341726
+  ]
+ },
+ {
+  "id": "P7.37",
+  "gap": "The delay between speaking and getting text (around half a second) is too long or is not made clear.",
+  "people": 2,
+  "comments": [
+   50344491,
+   50350597
+  ]
+ },
+ {
+  "id": "P7.38",
+  "gap": "The glasses only offer input; they should also have a display or other smart-glasses functions.",
+  "people": 4,
+  "comments": [
+   50344821,
+   50344952,
+   50346265,
+   50351062
+  ]
+ },
+ {
+  "id": "P7.39",
+  "gap": "How sounds such as vowels or open-mouth words can be told apart when the mouth stays closed.",
+  "people": 2,
+  "comments": [
+   50340822,
+   50349538
+  ]
+ },
+ {
+  "id": "P7.40",
+  "gap": "Similar silent-speech projects have existed for years without producing a working product, so there is reason for doubt that this one will.",
+  "people": 2,
+  "comments": [
+   50341688,
+   50354516
+  ]
+ },
+ {
+  "id": "P7.41",
+  "gap": "The company may really be aiming for, or soon end in, a purchase by a large smart-glasses maker.",
+  "people": 4,
+  "comments": [
+   50341640,
+   50344952,
+   50346979,
+   50347018,
+   50349823
+  ]
+ },
+ {
+  "id": "P7.42",
+  "gap": "Whether data handling and security certification will be good enough for employers to allow its use at work.",
+  "people": 2,
+  "comments": [
+   50343283,
+   50350013
+  ]
+ },
+ {
+  "id": "P7.43",
+  "gap": "Wish to use it for silent private conversation between people, such as calls or messaging, not only for computer input.",
+  "people": 3,
+  "comments": [
+   50340339,
+   50341091,
+   50348814
+  ]
+ }
+]

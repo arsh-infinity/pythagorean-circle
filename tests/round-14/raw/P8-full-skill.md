@@ -1,0 +1,82 @@
+I understood: this is Coldframe, a honeypot that imitates Danfoss and Dixell supermarket fridge controllers, and you want a critical, honest review of what is wrong, missing or unclear, plus the questions and criticism to expect, before sharing it publicly.
+
+- Doesn't publishing the source let attackers fingerprint it and skip it?
+- You even name the exact 8,202 bytes and header order; that's a recipe.
+- How long will it stay convincing once the repository is popular?
+- Doesn't posting it publicly burn the two live instances?
+- One day live with only generic scanners means there are no results yet.
+- Come back after a month or more with what real attackers did.
+- Then write up what they typed, clicked and tried next.
+- Which "events in the past weeks"? Link the news and explain what happened.
+- Most readers have never heard of attacks on supermarket fridges.
+- What harm was done: spoiled food, lost medicine?
+- A fridge controller on a cloud IP looks fake at once.
+- Real ones sit on shop, business or mobile lines, not DigitalOcean.
+- The README itself says cloud IPs look suspicious.
+- Can I run it from a home connection or through a tunnel?
+- "Resembled perfectly" is too strong; the README itself lists guesses.
+- Some XML replies are guessed and the Dixell MAC prefix is a placeholder.
+- The real favicon and start page are also missing.
+- Have you ever compared it with a physical unit?
+- How much came only from Shodan records and manuals?
+- Shodan not tagging it as a honeypot proves little about human attackers.
+- Was it checked against Censys or GreyNoise too?
+- Skilled attackers check behaviour, not just headers.
+- How is it different from Conpot or T-Pot?
+- Why not make it a Conpot template or T-Pot module?
+- People would get existing logging and dashboards for free.
+- What does it add over eppser/danfoss-ak-sm-decoy, which it builds on?
+- That project reportedly has SNMP, Service Tool and a richer store; why not contribute there?
+- Is it safe to run? What if someone breaks into the Python process itself?
+- It parses hostile input with a hand-made Python server.
+- Could a hacked instance be used to attack others?
+- Say clearly where not to deploy it, such as a shop's or office's network.
+- Outbound blocking is only a note for the user; enforce it by default.
+- The fake dashboard is small, so a human attacker may leave quickly.
+- After the defrost button, what else can they do?
+- Do temperatures react after a defrost? If not, it's obviously fake.
+- Add believable physics: drifting temperatures and alarms going off.
+- Are two or three personas in one script enough to hold visitors for long?
+- Attackers might stay longer if the store feels alive.
+- Default logins succeed at once; won't a real attacker find that suspicious?
+- Copying Danfoss and Dixell names and pages: any trademark or copyright trouble?
+- Did you ask or tell the vendors?
+- Could people who deploy it get into legal trouble too?
+- Could a hosting provider complain about an "exposed industrial device"?
+- What will you do with what you catch?
+- Please publish the logs, or a live dashboard or map.
+- Right now there are only JSON lines and a small summary script.
+- A feed of attacker IPs would let others block them.
+- Will you warn the shops, the vendors or a CERT?
+- Why are fridge controllers on the public internet at all?
+- Shouldn't vendors or shops fix that first?
+- Could it notify owners of exposed controllers instead?
+- The real fix is taking them offline and changing default passwords.
+- How does a honeypot help a shop owner? Add advice for them.
+- Who should run this: researchers, shops or hobbyists?
+- There's no screenshot of the fake dashboard, the part I most want to see.
+- Put it at the top of the README and the post.
+- Can it send alerts by email, Telegram or webhook on a first real login?
+- Can it export to syslog, Splunk, Elastic or another SIEM?
+- MISP or STIX export would help security teams.
+- One big Python file is hard to review and extend.
+- Move personas into separate config files so others can add devices.
+- How will it grow beyond fridges otherwise?
+- "Standard library only" isn't a security argument by itself.
+- Please add more devices: Carrier, Emerson, Eliwell or Siemens controllers.
+- Solar inverters and EV chargers would be interesting too.
+- Fake units on Shodan spoil the counts researchers and authorities rely on.
+- It logs IP addresses and passwords; what about EU privacy law?
+- How long are the logs kept?
+- What is the legal basis for collecting them in the EU?
+- Does the README, with default logins and CVE links, help copycats?
+- The README is a dense wall of details; start with a short summary.
+- It claims patched firmware 4.3.1; why would an attacker bother with that?
+- A correct "code of the day" is logged but doesn't let them in.
+- That loses the "second move" for the most interesting exploit.
+- Does Python's TLS fingerprint (JA3S/JARM) match a real unit's nginx?
+- Error pages and timing may differ from real nginx, too.
+- Default store name and MAC stay the same unless changed, an easy signature.
+- Without shared findings, isn't this just a hobby project?
+
+An AI made this list, so show your work to a real person too. For the check sheet, ask for **full**.

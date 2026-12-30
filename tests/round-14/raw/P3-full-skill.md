@@ -1,0 +1,77 @@
+I understood: this is Kanly, a free browser app for learning Japanese kanji through their parts, and you want a critical, honest review of what is wrong, missing or unclear, plus the questions and criticism to expect, before sharing it publicly.
+
+- A language model wrote the stories and keywords; the README says so, the post doesn't.
+- Has anyone who really knows Japanese checked the cards? How many?
+- The JMdict dictionary check can't confirm origin stories or part breakdowns.
+- Which stories are real origins and which are invented memory aids? Label each one.
+- Cite sources for the real origins, such as Outlier or Dong Chinese.
+- Some stories look like folk etymology, and learners will take them as fact.
+- How is this better than WaniKani?
+- How does it compare with Heisig's Remembering the Kanji and Kanji Koohii?
+- What about KanjiDamage, jpdb, Kanji Study or a plain Anki deck?
+- The site and post compare only with Hanly; answer this on the page.
+- Learning single kanji with English keywords is disputed; many say learn whole words instead.
+- Progress lives in one browser; clearing data or changing phone could lose months.
+- A manual download isn't enough, because people forget to do it.
+- Can I sync between my phone and laptop?
+- Safari on iOS may delete stored data; add backup reminders or automatic backup.
+- Can I import what I already know from WaniKani or Anki?
+- Can I export the cards to Anki?
+- Without export, I'm tied to one site that might stop.
+- There is no writing practice; stroke order is only shown.
+- Let me draw the kanji with a finger or pen and check it.
+- I forget kanji that I never write.
+- Four-choice quizzes let me guess and only train recognition.
+- Let me type answers from the start instead.
+- A lucky right answer may count as known and inflate my level.
+- Do I need hiragana and katakana first? The start doesn't make it clear.
+- How many cards a day should a beginner do, and where do I start?
+- Link your kana trainer, or add a kana step for total beginners.
+- Explain on'yomi and kun'yomi before asking me about them.
+- Many kanji have several readings; which one counts as right in the quiz?
+- Several on and kun readings on one card may feel overwhelming.
+- Teach readings through real words, not as isolated sounds.
+- Example sentences are missing; single words don't show how a kanji is used.
+- Audio seems to be only the browser's speech voice, so quality depends on the device.
+- The voice may misread words or be missing on some devices.
+- I'd like recorded readings, with pitch accent.
+- Many kanji are meaning plus sound; show the sound part much more clearly.
+- Can I browse by sound family, such as 寺 in 時, 持 and 侍?
+- 侵 is split into four bits, though its right side is one shared sound part.
+- Part names don't match stories: ⺕ is "hand" in data but "a broom" in the story.
+- 又 is labelled "also" but used as "hand"; that confuses a parts-based method.
+- Do part names match standard radicals, WaniKani or Heisig, or must I relearn them?
+- What decides the order? Frequency first can show complicated kanji early.
+- I'd prefer simple parts first, then the kanji built from them.
+- Let me choose a set: JLPT N5 or school grade 1.
+- For a trip, I'd rather learn signs, menus and station names.
+- Does it accept synonyms and small typos? Let me add my own.
+- One keyword is narrow: 本 is "book", but also means origin or main.
+- How do I report or fix a wrong card?
+- Give me a daily goal, a new-card limit and "done for today".
+- An endless stream of cards would make me quit.
+- Why a home-made memory formula instead of FSRS, as in Anki?
+- Is there evidence that your scheduling works better?
+- Has it been tested against real review logs?
+- "Helpful for my girlfriend" is the only evidence that it works.
+- Do people remember more than with ordinary flashcards?
+- You're a beginner yourself; why trust your course on 2,136 kanji?
+- The name is one letter from Hanly; is its author fine with that?
+- The look is close to Hanly too, so people may confuse them.
+- Dune readers will think of "kanly", the vendetta.
+- Look-alike kanji such as 待/持 and 末/未 need their own comparison drill.
+- Meanings are in English only; add other languages, starting with your own Polish.
+- The keywords won't help learners who read other languages.
+- The site loads PostHog analytics; mention that beside "No account, progress is in your browser".
+- The script is about 5.5 MB uncompressed; will it load slowly on phones?
+- Does the installed app work fully offline on iPhone and Android?
+- How large is the full download?
+- Being quizzed before seeing the card may feel like guessing.
+- What do the coloured tile borders mean? Explain them at the start.
+- Tile borders, memory times, reader and graph: too many ideas at once?
+- A new user needs one simple path.
+- Some parts are only visual, like 照 = 昭 + 灬, and explain no origin.
+- The README has no picture or GIF of the app.
+- With phone translation and AI, who still needs all these kanji?
+
+An AI made this list, so show your work to a real person too. For the check sheet, ask for **full**.

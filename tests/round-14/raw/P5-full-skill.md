@@ -1,0 +1,78 @@
+I understood: this is Emittr, which turns a rooted Android phone into a USB keyboard and mouse controlled from a web page, and you want a critical, honest review of what is wrong, missing or unclear, plus the questions and criticism to expect, before sharing it publicly.
+
+- "Nobody blocks a keyboard" is false: USB device control can allow-list keyboards by ID.
+- USBGuard does it on Linux, and Windows has device-installation policies.
+- High-security sites also glue, fill or lock their USB ports.
+- Your roadmap plans vendor spoofing to get past whitelists, which contradicts the title.
+- Isn't this just a Rubber Ducky or BadUSB on a phone?
+- Using it on a locked-down work machine could get you fired; add a clear warning.
+- Could someone be prosecuted for using it without permission?
+- If a machine is locked down on purpose, why not ask the admin?
+- The web page has no PIN or login; pairing is only on the roadmap.
+- Anyone on the same Wi-Fi could type into the target machine.
+- The server listens on 0.0.0.0:8088, so it is open to the whole network.
+- Passwords and SSH keys cross the network over plain HTTP by default.
+- Make HTTPS and pairing the default before launch.
+- Is there a localhost-only mode? It seems to be only planned.
+- An air-gapped machine linked to a phone on Wi-Fi is no longer air-gapped.
+- Calling it "air-gap safe" or "100% network-isolated" is misleading.
+- Few people have a rooted phone, so who can actually use this?
+- That group is shrinking, too.
+- Why not a cheap Raspberry Pi Zero, Pico or ESP32-S3, without rooting anything?
+- Make one of those boards a supported option.
+- Why trust a rooted phone with master passwords?
+- Passwords still pass through the phone you say you don't trust.
+- How is it different from Kali NetHunter's HID keyboard?
+- How is it different from android-hid-client, android-keyboard-gadget and USB Gadget Tool?
+- None of these is credited or compared; say what is new.
+- How is it different from a Flipper Zero, P4wnP1 or O.MG cable?
+- The README demos are placeholders ("Actual demo soon"); show one real video.
+- A video of it typing in a BIOS or GRUB is the proof people want.
+- Record Windows, a TV or a kiosk as well, as you planned.
+- Only US layout works; UK, AZERTY and QWERTZ are still on the roadmap.
+- Passwords with symbols will come out wrong on German or French machines.
+- Does it warn me when the target uses another layout?
+- What about accents, Unicode and Caps Lock?
+- "Zero footprint" is false: the operating system logs a new USB device.
+- Security tools can flag 1,000 WPM typing and record the commands.
+- Typed commands also stay in shell history.
+- "Spotless forensic audit trail" reads like an advert for attackers.
+- The README reads as AI-written hype: "Keystroke Cannon", "superpowers" and emoji tables.
+- Say plainly what it does, how to install it and what its limits are.
+- The slogans make it hard to trust software that runs as root.
+- Which phones really work? Put a list by model and ROM first.
+- Many stock kernels lack the HID gadget option, so root alone isn't enough.
+- Does it work on recent phones? The tested list looks old.
+- The list seems to stop around Pixel 4 and Galaxy S10.
+- Typing is one-way; how do I know no characters were dropped?
+- Is there any check that a long script or SSH key arrived intact?
+- One lost character in a root script could be dangerous.
+- The target gives no feedback, so long scripts are typed blind.
+- A popup could send a password into the wrong window.
+- Can I get text or the screen back, as with PiKVM or JetKVM?
+- Why not just use a normal USB keyboard?
+- A proper KVM also shows you the screen.
+- Could it work without root, over Bluetooth HID? I'd use that version.
+- It would fail in BIOS but cover most everyday cases.
+- An open pull request reports Windows 11 never configuring the gadget on a OnePlus 6.
+- That undercuts the claim that it works on every system.
+- Does it really work in BIOS? The setup script doesn't declare a boot-protocol keyboard.
+- "Lab tested" and "Verified" devices: tested by whom, and where are the results?
+- "Genuine HID" is overstated: it reports Linux Foundation vendor ID 0x1d6b.
+- It also announces serial "EMITTR-0001", which is easy to spot.
+- Can the vendor and product ID be changed, and should that be offered?
+- Which certification does "certified USB-IF HID" refer to?
+- SECURITY.md lists the WebSocket origin check as future work.
+- Could a web page I visit then send keystrokes?
+- Self-signed certificates don't give "zero browser warnings", as the site claims.
+- I'd like saved snippets, macros and DuckyScript support.
+- How is it different from KeePass-to-USB projects?
+- A Bitwarden or KeePass hookup would avoid copying passwords by hand.
+- What is the honest everyday use beyond BIOS screens and headless servers?
+- Rooting can break banking apps and weakens the phone.
+- Many recent phones can't be unlocked at all.
+- Why a web server rather than an ordinary Android app?
+- "~1000 WPM" is unproven; do slow BIOSes or remote consoles keep up?
+- Can it transfer files? Typing alone is limited.
+
+An AI made this list, so show your work to a real person too. For the check sheet, ask for **full**.

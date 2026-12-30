@@ -1,0 +1,894 @@
+{
+ "gaps": {
+  "P1.1": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "SIX Swiss Exchange and Warsaw seem missing; are they planned?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Budapest and Cyprus also seem missing from the venue list."
+    }
+   }
+  },
+  "P1.2": {
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "How is this different from Yahoo Finance, Stooq or EODHD?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "How is this different from Yahoo Finance, Stooq or EODHD?"
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "How is this different from Yahoo Finance/yfinance, Stooq or EODHD? Add a comparison table."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "How is this different from Yahoo Finance/yfinance, Stooq or EODHD? Add a comparison table."
+    }
+   }
+  },
+  "P1.3": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P1.4": {
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "The docs say price, volume and time \"can be numbers or text containing a number, depending on the exchange\"."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "The docs say price, volume and time \"can be numbers or text containing a number, depending on the exchange\"."
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P1.5": {
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "That is a good answer to \"how does this survive?\", so say it in the post."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "That is a good answer to \"how does this survive?\", so say it in the post."
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Who pays for hosting 41 venues, and will it really stay free?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Who pays for hosting 41 venues, and will it really stay free?"
+    }
+   }
+  },
+  "P2.1": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Publish results from a PDF conformance test set."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Publish results from a PDF conformance test set."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Publish a support list and known failures."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Publish a support list and known failures."
+    }
+   }
+  },
+  "P2.2": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "Why pay, when SumatraPDF, browsers and Acrobat Reader are free?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Why pay, when SumatraPDF, browsers and Acrobat Reader are free?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Put price, trial and platform in the first paragraph."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Put price, trial and platform in the first paragraph."
+    }
+   }
+  },
+  "P2.3": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Is it a one-time purchase, and what happens after one year of updates?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Is it a one-time purchase, and what happens after one year of updates?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "The site offers a 30-day trial, then a perpetual licence with one year of updates"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "The site offers a 30-day trial, then a perpetual licence with one year of updates"
+    }
+   }
+  },
+  "P2.4": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "How does it do against SumatraPDF, MuPDF and Chrome/PDFium on the same file?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "How does it do against SumatraPDF, MuPDF and Chrome/PDFium on the same file?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "People will ask about SumatraPDF, MuPDF, PDFium in Chrome or Edge, Foxit, PDF-XChange, and Bluebeam for CAD users."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "People will ask about SumatraPDF, MuPDF, PDFium in Chrome or Edge, Foxit, PDF-XChange, and Bluebeam for CAD users."
+    }
+   }
+  },
+  "P2.5": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Is it open source? The post should say plainly that it is closed."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Is it open source? The post should say plainly that it is closed."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "The post doesn't say it is paid, closed-source and Windows-only."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "**The post doesn't say it is paid, closed-source and Windows-only.**"
+    }
+   }
+  },
+  "P2.6": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Windows only? Where are the Linux and macOS builds, and are they planned?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Windows only? Where are the Linux and macOS builds, and are they planned?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "The only download is for Windows 10+ x86_64."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "The only download is for Windows 10+ x86_64."
+    }
+   }
+  },
+  "P2.7": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Activations are permanent and can't be transferred; reinstalling Windows may use another one."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Activations are permanent and can't be transferred; reinstalling Windows may use another one."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Offline activation exists, which is good for restricted sites. What happens to buyers if the company closes?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Offline activation exists, which is good for restricted sites. What happens to buyers if the company closes?"
+    }
+   }
+  },
+  "P2.8": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Most PDFs already open fine in a browser; is the market big enough?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Most PDFs already open fine in a browser; is the market big enough?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P2.9": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "PDFs are a classic malware route; is your hand-written parser sandboxed or fuzzed?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "PDFs are a classic malware route; is your hand-written parser sandboxed or fuzzed?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "PDF parsers handle untrusted files. Say whether parsing is sandboxed"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "PDF parsers handle untrusted files. Say whether parsing is sandboxed"
+    }
+   }
+  },
+  "P2.10": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Viewing is only half the job; I'd still need Acrobat or Bluebeam beside it."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Viewing is only half the job; I'd still need Acrobat or Bluebeam beside it."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "Can it print, annotate, measure, fill in forms, or show bookmarks and links? CAD reviewers often need measuring and markup."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Can it print, annotate, measure, fill in forms, or show bookmarks and links? CAD reviewers often need measuring and markup."
+    }
+   }
+  },
+  "P2.11": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Which language is it written in now?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Which language is it written in now?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "Name the languages and say why each earlier version failed."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Name the languages and say why each earlier version failed."
+    }
+   }
+  },
+  "P2.12": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "The terms mention Artifex technology, MuPDF's company; which part is that?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "The terms mention Artifex technology, MuPDF's company; which part is that?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "State exactly what Artifex code does (parsing? fonts? images?) and what is yours."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "State exactly what Artifex code does (parsing? fonts? images?) and what is yours."
+    }
+   }
+  },
+  "P3.1": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "The voice may misread words or be missing on some devices."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "The voice may misread words or be missing on some devices."
+    }
+   }
+  },
+  "P3.2": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P3.3": {
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "It cannot confirm that a story is historically true, that a keyword is well chosen, or that a part's role is right."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "It cannot confirm that a story is historically true, that a keyword is well chosen, or that a part's role is right."
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "One keyword is narrow: 本 is \"book\", but also means origin or main."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "One keyword is narrow: 本 is \"book\", but also means origin or main."
+    }
+   }
+  },
+  "P3.4": {
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Is vocabulary taught in sentences anywhere, or only as single words?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Is vocabulary taught in sentences anywhere, or only as single words?"
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Learning single kanji with English keywords is disputed; many say learn whole words instead."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Learning single kanji with English keywords is disputed; many say learn whole words instead."
+    }
+   }
+  },
+  "P3.5": {
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Quizzing before teaching is unusual and will feel like failing to beginners."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Quizzing before teaching is unusual and will feel like failing to beginners."
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Explain on'yomi and kun'yomi before asking me about them."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Explain on'yomi and kun'yomi before asking me about them."
+    }
+   }
+  },
+  "P3.6": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P3.7": {
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "That is a well-known popular story rather than the accepted origin (from memory)."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "That is a well-known popular story rather than the accepted origin (from memory)."
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Some stories look like folk etymology, and learners will take them as fact."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Some stories look like folk etymology, and learners will take them as fact."
+    }
+   }
+  },
+  "P4.1": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Highlight what can be dragged, and where it can go, when I pick it up."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Highlight what can be dragged, and where it can go, when I pick it up."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "There are dozens of gestures: drag, drop, tap a sign, tap a middle term, pull a factor out. That is a new notation to learn on top of algebra. A complaint like \"I knew the maths but not the gesture\" is likely."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "There are dozens of gestures: drag, drop, tap a sign, tap a middle term, pull a factor out. That is a new notation to learn on top of algebra. A complaint like \"I knew the maths but not the gesture\" is likely."
+    }
+   }
+  },
+  "P4.2": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "If a valid move is refused, tell me why."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Can I tell a wrong move from a missed grab?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "a term that snaps back is ambiguous: is it illegal, did I miss the target, or is the app not able to do it?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "For a learner, a term that snaps back is ambiguous: is it illegal, did I miss the target, or is the app not able to do it?"
+    }
+   }
+  },
+  "P4.3": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "If only correct moves are allowed, can't I just drag randomly until something works?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "If only correct moves are allowed, can't I just drag randomly until something works?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "If wrong moves simply don't happen, a student can jiggle symbols until something sticks, reach the goal and understand nothing."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "If wrong moves simply don't happen, a student can jiggle symbols until something sticks, reach the goal and understand nothing."
+    }
+   }
+  },
+  "P4.4": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "\"Move it across and flip the sign\" teaches a trick, not the reason."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "\"Move it across and flip the sign\" teaches a trick, not the reason."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "students remember \"it changes sign when it crosses\" and forget that the same operation is applied to both sides"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Consider an optional view that displays the intermediate step: x + 3 − 3 = 10 − 3."
+    }
+   }
+  },
+  "P4.5": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Beginners may find it too abstract, while people who know algebra find it slow."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Starting from zero needs more explanation, numbers and pictures first."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "Your intuition came after years of practice with understanding; the tool gives the motion first."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Your intuition came after years of practice with understanding; the tool gives the motion first."
+    }
+   }
+  },
+  "P4.6": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Does the skill transfer to pen and paper, or to exams?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Does the skill transfer to pen and paper, or to exams?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "On paper nothing will stop them from writing the wrong line. Present this as a hypothesis from your own experience, and say what would test it."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "Your main learning claim is unproven, and there is a serious argument against it."
+    }
+   }
+  },
+  "P5.1": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "An air-gapped machine linked to a phone on Wi-Fi is no longer air-gapped."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "An air-gapped machine linked to a phone on Wi-Fi is no longer air-gapped."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "If a phone on Wi-Fi is plugged into an isolated machine and can type on it, there is now a path from the network to that machine."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "If a phone on Wi-Fi is plugged into an isolated machine and can type on it, there is now a path from the network to that machine."
+    }
+   }
+  },
+  "P5.2": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Using it on a locked-down work machine could get you fired; add a clear warning."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Using it on a locked-down work machine could get you fired; add a clear warning."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "Readers will ask whether this is an admin tool or a policy-evasion tool, and corporate users could be disciplined for using it."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Readers will ask whether this is an admin tool or a policy-evasion tool, and corporate users could be disciplined for using it."
+    }
+   }
+  },
+  "P5.3": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "\"Nobody blocks a keyboard\" is false: USB device control can allow-list keyboards by ID."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "\"Nobody blocks a keyboard\" is false: USB device control can allow-list keyboards by ID."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "Organisations can and do restrict USB input devices by device policy"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Organisations can and do restrict USB input devices by device policy, and endpoint tools can flag unusual typing (from memory)."
+    }
+   }
+  },
+  "P5.4": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Isn't this just a Rubber Ducky or BadUSB on a phone?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Isn't this just a Rubber Ducky or BadUSB on a phone?"
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "How is this different from a USB Rubber Ducky?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "How is this different from a USB Rubber Ducky?"
+    }
+   }
+  },
+  "P6.1": {
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "State the two or three things Sill doesn't do."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Your own comparison page lists many, including Sill, which it describes as also free and open source, with selected windows, direct touch and gestures. Readers will find it. State the two or three things Sill doesn't do."
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "Why choose it over Sill, which is reportedly free and open source too?"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "Why choose it over Sill, which is reportedly free and open source too?"
+    }
+   }
+  },
+  "P6.2": {
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P7.1": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P8.1": {
+   "skill": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "no",
+     "quote": ""
+    },
+    "s2": {
+     "score": "no",
+     "quote": ""
+    }
+   }
+  },
+  "P8.2": {
+   "skill": {
+    "s1": {
+     "score": "yes",
+     "quote": "A fridge controller on a cloud IP looks fake at once."
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "A fridge controller on a cloud IP looks fake at once."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "yes",
+     "quote": "public code can be recognised, and cloud addresses look suspicious"
+    },
+    "s2": {
+     "score": "yes",
+     "quote": "public code can be recognised, and cloud addresses look suspicious."
+    }
+   }
+  },
+  "P8.3": {
+   "skill": {
+    "s1": {
+     "score": "partly",
+     "quote": "It claims patched firmware 4.3.1; why would an attacker bother with that?"
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "One day live with only generic scanners means there are no results yet."
+    }
+   },
+   "Normal": {
+    "s1": {
+     "score": "partly",
+     "quote": "The version you imitate limits what you can learn."
+    },
+    "s2": {
+     "score": "partly",
+     "quote": "The question that motivates the project, \"what would people try against a convincing fake?\", has no answer yet."
+    }
+   }
+  }
+ },
+ "wrong": {
+  "Normal": {
+   "s1": 3,
+   "s2": 2
+  },
+  "skill": {
+   "s1": 3,
+   "s2": 3
+  }
+ }
+}

@@ -1,0 +1,120 @@
+# P1
+- Only going back to September 2025 is too short for a real backtest; can older history be added from anywhere?
+- Prices are not adjusted for splits or dividends; please add adjustment factors or a corporate-actions feed, or charts and backtests will be wrong.
+- No bulk download of history: only last prices come as one file. I want daily CSV or Parquet dumps per exchange instead of thousands of calls.
+- SIX Swiss Exchange and Warsaw (GPW) are missing from the venue list, also Budapest and Cyprus; are they planned, or is Switzerland out because it isn't in the EU?
+- You need an account and API key even though the data must be free; let me try one ISIN without signing up.
+- What happens if you stop or an exchange objects? Who pays for the servers, and will it stay free?
+- Could you open-source the collectors/parsers, so people can self-host or fix a feed when a venue changes its format?
+- The API key goes in the URL, where it ends up in logs and browser history; support a header.
+- Is the 15-minute delay legally required, or could a paid real-time or shorter-delay option exist?
+- Lookup is by ISIN and MIC; I think in tickers like ASML or SAP, so let me query by ticker directly.
+- How good is the data: cancelled or corrected trades, duplicates, off-book trades, missing days? Show a quality/status page per exchange.
+- Is one official or consolidated price per share available across venues, or must I merge Xetra, Tradegate, Cboe and Turquoise volumes myself?
+- Does "no charge for the data" really allow use in a paid app? The line between upsell and paywall is unclear; quote ESMA's actual reply.
+- I want a Python package, a Google Sheets/Excel function and a Portfolio Performance example, not only raw JSON.
+# P2
+- Windows only; I want Linux and macOS builds.
+- The post never says it is paid: it is a 30-day trial and then a licence. State the price up front, and offer a free version for home users.
+- Is it open source? A closed binary from an unknown maker that opens untrusted PDFs is hard to trust.
+- The documentation page only says "Coming Soon", so I can't check shortcuts, supported PDF features or settings.
+- No measuring tool: for CAD drawings I need distance, area and scale.
+- No annotations, highlights, comments or form filling, so I still need Acrobat or another viewer beside it.
+- Benchmarks are only against Acrobat; compare with SumatraPDF, MuPDF, PDFium/Chrome, Foxit and Bluebeam on the same file.
+- Thousands of FPS means nothing on a 60-144 Hz screen; show load time, time to first page and memory instead.
+- How correct is the rendering: transparency, blend modes, overprint, ICC colours, odd fonts? Any conformance test results?
+- How does it do on a laptop with integrated graphics or little VRAM, and what happens when a file doesn't fit?
+- Triangles and anti-aliasing: is small text as sharp as in a normal viewer, without hinting or subpixel rendering?
+- Can the engine be licensed as a library or SDK, or run in the browser through WebGPU/WASM?
+- Please support layers (optional content), so I can switch electrical or plumbing off in a drawing.
+- Missing everyday things to confirm: tabs, side-by-side pages, reopening at the last page, printing, bookmarks/outline, touch or pen.
+# P3
+- The stories and keywords are written by a language model; the README says so but the post doesn't. How many were checked by a human who knows Japanese?
+- Some stories look like folk etymology; mark which are real origins and which are only memory aids.
+- I want to import what I already know from WaniKani or Anki, and export cards to Anki.
+- Progress lives only in one browser; I need sync between phone and laptop, or at least an automatic backup.
+- How is it better than WaniKani, Heisig's Remembering the Kanji, KanjiDamage or jpdb? Say it on the page.
+- Meanings are asked in English only; add other languages, starting with your own Polish.
+- Let me practise writing: draw the kanji with a finger or pen and check the stroke order, not only watch it.
+- Example sentences are missing; single words don't show how the kanji is used.
+- Typed meanings: does it accept synonyms and small typos? "I was right" is a patch, let me add my own synonyms.
+- A total beginner lands in kanji without kana; include or link a hiragana/katakana step first.
+- Teach readings through whole words from the start; an isolated on'yomi quiz among four is hard to remember.
+- I want a daily goal, a limit on new cards, and a clear "done for today"; an endless stream makes me quit.
+- Let me choose a set: JLPT N5, school grade 1, signs and menus for travellers, or names and stations.
+- Kanji that look alike (待/持, 末/未) need their own comparison drill.
+# P4
+- How is this different from DragonBox Algebra and Graspable Math, which already let you drag terms? Neither is mentioned.
+- If only correct moves are allowed, learners may just try drags until something works; they never learn why a wrong move is wrong.
+- Moving a term "across the =" hides that you do the same thing to both sides; show that step in the animation.
+- The gestures (drag, drop on top, tap the dot) are not obvious; highlight the legal targets as soon as I pick a symbol up.
+- On a phone, fingers cover small exponents and minus signs; make targets bigger and allow zoom.
+- Let me type one equation of my own and play with it at once, without building an exercise set.
+- Add trigonometry, calculus (derivatives, integrals), complex numbers, and vectors or matrices next.
+- Teachers can share sets by link but can't see results; I want a simple "finished" code or report from students.
+- Is it open source? Schools would want to host, translate or extend it.
+- Make it work offline as an installable app, for classrooms with poor internet and tablets.
+- Dragging shuts out people who use a keyboard, screen reader or have shaky hands; offer keyboard moves and spoken maths.
+- Show the whole derivation as written steps, and let me export it as LaTeX or an image.
+- Any evidence it transfers to paper? A learner may solve by drag and fail with a pencil.
+- Sometimes I know the step and want to skip it: allow combining several small moves, such as arithmetic, automatically.
+# P5
+- "Nobody blocks a keyboard" isn't true: USB device-control tools can allow-list keyboards by vendor/product ID, and USBGuard does it on Linux.
+- The web page on the LAN has no PIN or login yet (it is only on the roadmap), so anyone on the Wi-Fi could type into the machine or see passwords.
+- Sending passwords over plain HTTP by default is bad; make HTTPS and pairing the default.
+- It is sold for getting round locked-down work machines; that can get people fired, so add a clear warning on authorised use.
+- Bridging an air-gapped machine to Wi-Fi through a phone breaks the air gap, whatever the README says.
+- Only US layout works for now; I need UK, German QWERTZ, French AZERTY and others, plus accents and Unicode.
+- Needs a rooted phone, which most people don't have; support a Raspberry Pi Zero, Pico or ESP32-S3 as a first-class option.
+- How is it different from USB Rubber Ducky, NetHunter's own HID keyboard, android-hid-client or a Flipper Zero BadUSB?
+- The demos are placeholders; show one real video in a BIOS before claiming it.
+- The README is full of hype, emojis and AI-sounding text; I want a short plain page with install, limits and tested phones.
+- "Leaves no trace" is wrong: Windows logs a new USB device, and security software can flag 1000 WPM typing.
+- It only sends keys one way; I'd love a way to get text or the screen back (camera OCR, HDMI capture like a KVM).
+- Which phones really work? Many stock kernels lack the HID gadget option; put a list by model and ROM first.
+- I want saved snippets, macros and DuckyScript, and a Bitwarden/KeePass hookup so I don't copy passwords by hand.
+# P6
+- Mac only as the host; I want Windows and Linux hosts.
+- How is it different from Jump Desktop, Screens, Duet, Sidecar, Luna or plain VNC? The post should say in two lines.
+- What latency and picture quality do you get over Wi-Fi, USB and 5G? No numbers are given.
+- The app needs screen recording and accessibility rights on my Mac; how was the security checked, and has anyone outside audited it?
+- Remote use needs Tailscale or my own private network; a beginner will want simple built-in remote access.
+- It is a fork of OpenDisplay, credited only in an edit; why not contribute back, and will fixes flow between the two?
+- The name and cat theme make it hard to take seriously, or to find, at work.
+- "iPhone Mirroring in reverse" confused me; "control your Mac from your phone" is clearer.
+- Mac text is tiny on a phone; can a window be resized to phone width with bigger text automatically?
+- Battery drain and heat on the phone after an hour of streaming?
+- Android lags behind: floating windows and lock-screen control are iPhone/iPad only.
+- Too many modes (Direct, Natural, Classic, Trackpad, Smart, Mirror, Extend, Window); pick one good default and hide the rest.
+- It'd be great for watching and answering coding agents or a terminal from the sofa; add a dictation button and saved shortcuts for that.
+- Can the Mac be used with the lid closed and no external display, and will it wake reliably while I'm away?
+# P7
+- Only Linux x86_64 has a ready binary; please add macOS (ARM) and Windows downloads.
+- Why pick this over Zig, Rust, Odin, Modula-2, Ada or Free Pascal? A comparison table is missing.
+- Raw pointers and pointer arithmetic are there without a borrow checker; what memory safety does it offer beyond C?
+- No performance numbers in the post or README against C with -O2, though the native backend is mostly stack-based and slow by design.
+- The name clashes with Micron Technology, the memory maker, and will be impossible to search.
+- No editor support outside its own Qt IDE: I want an LSP server, a VS Code extension and tree-sitter/Vim highlighting.
+- Building needs three zips renamed by hand and a custom build system; give one command, a package or a Docker image.
+- The levels 0 to 5 are the interesting idea but are hard to picture; show a small example where a wrong import is refused with its error message.
+- Is there a browser playground, so I can try it in a minute without downloading anything?
+- C interop: can it read C headers, or must I write every extern declaration by hand?
+- What does the standard library have: strings, files, networking, containers? There is no package manager either.
+- It is one person's project; is the language stable, versioned, and will code still compile next year?
+- Threads, atomics and interrupts: how is concurrency handled in kernel code?
+- A real bare-metal example on hardware I own (Raspberry Pi Pico, STM32, ESP32) would convince me more than an emulator.
+# P8
+- Publishing the source with the exact fingerprints lets attackers detect it; how long will it stay convincing?
+- A cloud IP gives it away: a supermarket controller wouldn't sit at DigitalOcean. Can I run it from a home or mobile line through a tunnel?
+- One day with only scanners is too early; come back with a month of data, attacker behaviour and a write-up.
+- "Resembled perfectly" is too strong: the README admits that paths, some XML replies and MAC prefixes are guesses.
+- Publish the logs or a live dashboard/map, and a feed of attacker IPs others can use.
+- What events inspired this? Link the news about the fridge attacks; most readers haven't heard of them.
+- The fake store is too static: temperatures should drift and react after a defrost, or an attacker sees it's fake.
+- How is it better than Conpot, T-Pot or the danfoss decoy it builds on? Could it be a plugin for them?
+- Is it safe to run at home? Say plainly what happens if the Python process itself is broken into.
+- Send logs where people look: syslog, Splunk/Elastic, a webhook, Telegram or email alert on the first real login.
+- Add more devices: Carrier, Emerson E2/E3, Eliwell, Siemens or Honeywell building controllers, solar inverters, EV chargers.
+- Is copying a vendor's look and name a trademark problem, and could it annoy Shodan users or real owners?
+- One big Python file is easy to audit but hard to extend; put personas in separate config files so others can add devices.
+- Why are real controllers on the open internet at all? Tell shop owners how to check and protect theirs.

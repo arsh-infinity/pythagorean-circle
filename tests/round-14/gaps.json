@@ -1,0 +1,162 @@
+[
+ {
+  "id": "P1.1",
+  "gap": "Several EU countries' exchanges, such as Poland, Hungary, Slovenia and Croatia, are missing and the page does not say why."
+ },
+ {
+  "id": "P1.2",
+  "gap": "It is not clear what this service offers over the many existing sources of free, delayed or cheap stock price data."
+ },
+ {
+  "id": "P1.3",
+  "gap": "It is not said whether the same kind of data will be offered for crypto exchanges under the EU's MiCA rules."
+ },
+ {
+  "id": "P1.4",
+  "gap": "Prices are returned as floating-point numbers, which is a poor format for exact money values."
+ },
+ {
+  "id": "P1.5",
+  "gap": "There is no assurance that the free service will keep running in the long term, as it is unclear who pays for it."
+ },
+ {
+  "id": "P2.1",
+  "gap": "The post does not explain how the viewer's rendering is checked for correctness against a reference."
+ },
+ {
+  "id": "P2.2",
+  "gap": "The price of about 60 dollars is high for a PDF viewer."
+ },
+ {
+  "id": "P2.3",
+  "gap": "The licence includes only a limited period of updates (one year)."
+ },
+ {
+  "id": "P2.4",
+  "gap": "Speed is compared only with Adobe Acrobat and not with other fast PDF viewers such as SumatraPDF, MuPDF or PDF-XChange."
+ },
+ {
+  "id": "P2.5",
+  "gap": "The software is closed source, or at least the post does not say whether it is open source."
+ },
+ {
+  "id": "P2.6",
+  "gap": "It is available only for Windows, with no native Linux or Mac version."
+ },
+ {
+  "id": "P2.7",
+  "gap": "Licence activations are limited in number and permanently tied to one computer, so they cannot be moved to a new one."
+ },
+ {
+  "id": "P2.8",
+  "gap": "Many people do not find PDFs slow, so the general pitch does not make clear who needs a faster viewer."
+ },
+ {
+  "id": "P2.9",
+  "gap": "Nothing is said about how safely the viewer handles malicious PDF files."
+ },
+ {
+  "id": "P2.10",
+  "gap": "It lacks features, such as annotating and editing, that established competitors at a similar price already have."
+ },
+ {
+  "id": "P2.11",
+  "gap": "The post does not name the programming language the viewer is written in."
+ },
+ {
+  "id": "P2.12",
+  "gap": "The post does not say whether PDF processing and rendering rely on existing libraries or are the author's own code."
+ },
+ {
+  "id": "P3.1",
+  "gap": "The spoken audio is poor quality, with robotic, unclear or wrong pronunciations."
+ },
+ {
+  "id": "P3.2",
+  "gap": "Characters are shown in a handwritten-style shape that differs from the standard computer font, with no explanation that they are the same character."
+ },
+ {
+  "id": "P3.3",
+  "gap": "Some of the English meanings given for characters are misleading or do not match their usual meaning in Japanese."
+ },
+ {
+  "id": "P3.4",
+  "gap": "Studying single characters with English keywords does little for real reading ability compared with learning whole words or reading texts."
+ },
+ {
+  "id": "P3.5",
+  "gap": "The \"How is it read?\" step is not explained, so beginners do not know what they are being asked to do."
+ },
+ {
+  "id": "P3.6",
+  "gap": "Readings and other hints are shown next to the example words by default, so learners are not made to recall them."
+ },
+ {
+  "id": "P3.7",
+  "gap": "The memory hints are invented rather than based on the characters' real origins or on how Japanese people learn them."
+ },
+ {
+  "id": "P4.1",
+  "gap": "The interface does not show which symbols can be moved, which moves are possible or how to trigger them."
+ },
+ {
+  "id": "P4.2",
+  "gap": "Dragging is unreliable: valid moves sometimes do nothing or behave differently from what the user expects."
+ },
+ {
+  "id": "P4.3",
+  "gap": "Because only correct moves are allowed, learners can drag things around mindlessly and get no feedback on wrong thinking."
+ },
+ {
+  "id": "P4.4",
+  "gap": "The app does not name or explain the mathematical rule behind each move."
+ },
+ {
+  "id": "P4.5",
+  "gap": "The app seems hard for people who have not already learned algebra."
+ },
+ {
+  "id": "P4.6",
+  "gap": "It is doubtful that dragging symbols on a screen teaches maths better than exercises with pen and paper."
+ },
+ {
+  "id": "P5.1",
+  "gap": "Connecting a phone that types scripts into an isolated computer defeats the purpose of isolating it and could bring in malware."
+ },
+ {
+  "id": "P5.2",
+  "gap": "The project promotes getting around workplace security without dealing with the need for permission, which many see as unethical or a firing offence."
+ },
+ {
+  "id": "P5.3",
+  "gap": "The claim that nobody blocks a keyboard is wrong, because some systems and tools do block or require approval of new USB keyboards."
+ },
+ {
+  "id": "P5.4",
+  "gap": "The device works the same way as the known \"BadUSB\" attack, which the post does not acknowledge."
+ },
+ {
+  "id": "P6.1",
+  "gap": "It is not clear how the app differs from existing options such as Sill, RustDesk, VNC or Apple's Sidecar."
+ },
+ {
+  "id": "P6.2",
+  "gap": "The product website's text reads like AI-written slogans, which is off-putting."
+ },
+ {
+  "id": "P7.1",
+  "gap": "The language makes programmers declare variables at the top of a scope, a restriction whose benefit for simple, fast compilation is doubtful today."
+ },
+ {
+  "id": "P8.1",
+  "gap": "The post reads as if it was written by AI rather than by the author."
+ },
+ {
+  "id": "P8.2",
+  "gap": "The fake device could be recognised as a honeypot from its internet address if it runs at a cloud provider rather than on a normal business or home connection."
+ },
+ {
+  "id": "P8.3",
+  "gap": "It is doubtful that the honeypot will produce useful results about real attackers."
+ }
+]
