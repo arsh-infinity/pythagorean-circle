@@ -1,8 +1,8 @@
 # Want to sell it?
 
-**The Pythagorean Circle is free to use, change and share. If you want to sell it, you must ask me first and pay me at least 10% of every sale.**
+**Anyone can get their work checked for free, and change and share the skill for free. If you want to sell it, you can, with my approval. You must ask me first and pay me at least 10% of every sale.**
 
-For example, if you sell it for $100, I get at least $10 from that sale.
+**Example:** you sell it for $100. At least $10 per sale comes to me, and the rest is yours.
 
 | What you want to do | Free? |
 |---|---|
