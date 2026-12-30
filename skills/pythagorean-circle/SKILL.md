@@ -1,6 +1,6 @@
 ---
 name: pythagorean-circle
-description: Use when a message starts with "Sergeant" and gives work to check, such as "Sergeant, check this", "Sergeant army" or "Sergeant quick". Checks work made with AI help (maths, code, essays, research, plans, designs or anything else). Shows what is proved, checked or only claimed, who did what, what nobody has checked, and what a real reader would ask that the work never answers. Use when the user asks to check, review or find gaps in work, asks what the AI got wrong or missed, or says a real person found a gap. Modes: readers (normal), army (ten helpers, uses much more), full (the check sheet), quick, found.
+description: 'Use when a message starts with "Sergeant" and gives work to check, such as "Sergeant, check this", "Sergeant army" or "Sergeant quick". Checks work made with AI help (maths, code, essays, research, plans, designs or anything else). Shows what is proved, checked or only claimed, who did what, what nobody has checked, and what a real reader would ask that the work never answers. Use when the user asks to check, review or find gaps in work, asks what the AI got wrong or missed, or says a real person found a gap. Modes: readers (normal), army (ten helpers, uses much more), full (the check sheet), quick, found.'
 ---
 
 # The Pythagorean Circle
