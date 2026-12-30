@@ -1,6 +1,6 @@
 # The Pythagorean Circle
 
-![A circle of grey dots. One orange dot is marked as missed.](images/banner.svg)
+![Sergeant, check this. It asks what real people would ask: who is it for, does it already exist, what does it not cover, why not use the free one.](images/hero.svg)
 
 **Helps you find what real people would notice in your work, and the AI missed.**
 
@@ -51,13 +51,25 @@ It is for any work made with AI: maths, code, essays, research, plans and more.
 
 I took posts that real people had already commented on. A gap counts only if two or more people noticed it. Then Claude checked the same posts without seeing the comments. Both sides got the same good prompt, word for word, and one side also got the skill.
 
-![Without the skill, Claude found 45% of the gaps. With the skill in army mode, it found 69%.](images/score.svg)
+<p>
+<img src="images/score.svg" width="49%" alt="Newest test: 45% of the gaps found without the skill, 69% with it in army mode">
+<img src="images/tests.svg" width="49%" alt="Opus army mode 45% to 69%. Opus normal mode 21% to 42%. Sonnet normal mode 18% to 33%.">
+</p>
+<p>
+<img src="images/readers.svg" width="49%" alt="Nine readers check your work: fan, insider, doubter, worrier, checker, looker, rival hunter, big idea reader and ordinary commenter">
+<img src="images/missed.svg" width="49%" alt="12 of the 40 gaps were found by neither side">
+</p>
+
+<details>
+<summary>The same numbers as a table</summary>
 
 | Claude | Mode | Without the skill | With the skill |
 |---|---|---|---|
 | Opus 5.6 | army (8 posts, 40 gaps) | 45% | **69%** |
 | Opus 5.6 | normal (7 other posts, 56 gaps) | 21% | **42%** |
 | Sonnet 5.6 | normal (the same 7 posts) | 18% | **33%** |
+
+</details>
 
 These are small tests, and each side ran once. The first row used different posts, so compare the two numbers in a row, not the rows with each other. The prompt, the rules, the answers and the limits are in [tests/](tests/RESULTS.md).
 

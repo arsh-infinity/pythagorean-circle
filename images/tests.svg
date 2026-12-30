@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-labelledby="t d">
+<title id="t">Three tests</title>
+<desc id="d">Opus 5.6 army mode 45 to 69 percent. Opus 5.6 normal mode 21 to 42 percent. Sonnet 5.6 normal mode 18 to 33 percent.</desc>
+<style>.f{animation:f .5s ease-out both}@keyframes f{from{opacity:0}to{opacity:1}}
+.t{transform-box:fill-box;transform-origin:right;transform:scaleX(0);animation:t 1.6s steps(24) both}@keyframes t{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+.g{transform-box:fill-box;transform-origin:left;animation:g 1.1s ease-out both}@keyframes g{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.p{transform-box:fill-box;transform-origin:center;animation:p 2.4s 3s ease-out infinite both}@keyframes p{from{transform:scale(1);opacity:.8}to{transform:scale(2.4);opacity:0}}
+.d{animation:d 1.6s linear infinite}@keyframes d{to{stroke-dashoffset:-24}}
+@media (prefers-reduced-motion:reduce){.f,.t,.g,.d{animation:none}.p{animation:none;opacity:0}}</style>
+<rect width="600" height="380" rx="22" fill="#ffc93c"/>
+<g font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<text x="40" y="60" font-size="30" font-weight="700" fill="#16181d" text-anchor="start" >Before and after the skill</text>
+<g class="f" style="animation-delay:0.20s"><rect x="40" y="88" width="520" height="70" rx="12" fill="#fff"/><text x="62" y="120" font-size="24" font-weight="700" fill="#16181d" text-anchor="start" >Opus 5.6</text>
+<text x="62" y="145" font-size="19" font-weight="400" fill="#5b606b" text-anchor="start" >army mode</text>
+<text x="400" y="134" font-size="30" font-weight="500" fill="#5b606b" text-anchor="end" >45%</text>
+<path d="M416 124h36m-10-9l10 9-10 9" fill="none" stroke="#16181d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="540" y="136" font-size="36" font-weight="800" fill="#16181d" text-anchor="end" >69%</text>
+</g>
+<g class="f" style="animation-delay:0.50s"><rect x="40" y="170" width="520" height="70" rx="12" fill="#fff"/><text x="62" y="202" font-size="24" font-weight="700" fill="#16181d" text-anchor="start" >Opus 5.6</text>
+<text x="62" y="227" font-size="19" font-weight="400" fill="#5b606b" text-anchor="start" >normal mode</text>
+<text x="400" y="216" font-size="30" font-weight="500" fill="#5b606b" text-anchor="end" >21%</text>
+<path d="M416 206h36m-10-9l10 9-10 9" fill="none" stroke="#16181d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="540" y="218" font-size="36" font-weight="800" fill="#16181d" text-anchor="end" >42%</text>
+</g>
+<g class="f" style="animation-delay:0.80s"><rect x="40" y="252" width="520" height="70" rx="12" fill="#fff"/><text x="62" y="284" font-size="24" font-weight="700" fill="#16181d" text-anchor="start" >Sonnet 5.6</text>
+<text x="62" y="309" font-size="19" font-weight="400" fill="#5b606b" text-anchor="start" >normal mode</text>
+<text x="400" y="298" font-size="30" font-weight="500" fill="#5b606b" text-anchor="end" >18%</text>
+<path d="M416 288h36m-10-9l10 9-10 9" fill="none" stroke="#16181d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="540" y="300" font-size="36" font-weight="800" fill="#16181d" text-anchor="end" >33%</text>
+</g>
+<text x="40" y="360" font-size="19" font-weight="400" fill="#4a3b00" text-anchor="start" >Army used other posts, so only compare across a row.</text>
+</g>
+</svg>
