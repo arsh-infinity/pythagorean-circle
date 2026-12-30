@@ -1,5 +1,7 @@
 # The Pythagorean Circle
 
+![A circle of grey dots. One orange dot is marked as missed.](images/banner.svg)
+
 **Helps you find what real people would notice in your work, and the AI missed.**
 
 ## Why I made this
@@ -48,6 +50,8 @@ It is for any work made with AI: maths, code, essays, research, plans and more.
 ## Does it work?
 
 I took posts that real people had already commented on. A gap counts only if two or more people noticed it. Then Claude checked the same posts without seeing the comments. Both sides got the same good prompt, word for word, and one side also got the skill.
+
+![Without the skill, Claude found 45% of the gaps. With the skill in army mode, it found 69%.](images/score.svg)
 
 | Claude | Mode | Without the skill | With the skill |
 |---|---|---|---|
